@@ -11,9 +11,7 @@ exercise) are: a mode to calculate the value _before_ taxes from a final price.
 
 This is simple as:
 
-```console
- iva [-rate int] value
-```
+``$ iva [-rate int] value``
 
 ## Contributing
 
