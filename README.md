@@ -16,7 +16,7 @@ This is as simple as:
 
 The default VAT rate is 21 (21%), but you may set a different one using the
 `-rate` flag. If you want to know the price before VAT instead, the `-inv` will
-tell iva to deduct the rate..
+tell iva to deduct the rate.
 
 ## License
 
