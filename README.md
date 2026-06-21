@@ -5,14 +5,18 @@ the final value after taxes using the Spanish general VAT rate of 21% by
 default, but allows for setting a different rate if necessary (10%, 4% also
 exist).
 
-Some minor improvements that may come in the future (but again, this is just an
-exercise) are: a mode to calculate the value _before_ taxes from a final price.
+Some minor improvements may come in the future (but again, this is just an
+exercise).
 
 ## Usage
 
-This is simple as:
+This is as simple as:
 
-`$ iva [-rate int] value`
+`$ iva [-inv] [-rate int] value`
+
+The default VAT rate is 21 (21%), but you may set a different one using the
+`-rate` flag. If you want to know the price before VAT instead, the `-inv` will
+tell iva to deduct the rate..
 
 ## License
 
